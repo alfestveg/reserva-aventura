@@ -1,0 +1,26 @@
+# Archivos del sistema Windows
+NTUSER.DAT*
+ntuser.dat*
+ntuser.ini
+
+# Carpetas del sistema y de usuario
+AppData/
+Contacts/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+OneDrive/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+
+# Configuración de Claude
+.claude.json
+.claude.json.backup
+.claude/
+.config/
+.local/
